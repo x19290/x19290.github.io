@@ -1,3 +1,1 @@
-# Hirok “h2” Horiuchi
-
-a programmer
+# [Hiroki Horiuchi <x19290@gmail.com>](x19290@gmail.com)
