@@ -2,4 +2,5 @@
 
 a programmer
 
-- [root](https://x19290.github.io/)
+- [py.nop](https://github.com/x19290/py.nop.git/)
+- [mk.gmake4u](https://github.com/x19290/mk.gmake4u.git/)
