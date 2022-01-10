@@ -2,6 +2,4 @@
 
 a programmer
 
-- [.](/)
-
-Mon Jan 10 14:02:14 JST 2022
+- [root](https://x19290.github.io/)
