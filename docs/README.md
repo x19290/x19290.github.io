@@ -1,5 +1,5 @@
-# x19290
+# Hirok “h2” Horiuchi
 
-Hirok “h2” Horiuchi, a programmer
+a programmer
 
 - [a.md](a.md)
