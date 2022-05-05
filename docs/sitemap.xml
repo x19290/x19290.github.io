@@ -4,22 +4,6 @@
 	xmlns:xhtml="http://www.w3.org/1999/xhtml"
 >
 	<url>
-		<loc>https://github.com/x19290/go.pkg-mod.elementary</loc>
-	</url>
-		<loc>https://github.com/x19290/go.vtbl.elementary</loc>
-	<url>
-	</url>
-		<loc>https://github.com/x19290/mk.gmake4u</loc>
-	<url>
-		<loc>https://github.com/x19290/py.io-pump</loc>
-	</url>
-	<url>
-		<loc>https://github.com/x19290/py.nop</loc>
-	</url>
-	<url>
-		<loc>https://github.com/x19290/py.os-redirect</loc>
-	</url>
-	<url>
-		<loc>https://github.com/x19290/py.solfege4u</loc>
+		<loc>https://x19290.github.io/mk.gmake4u</loc>
 	</url>
 </urlset>
